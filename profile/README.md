@@ -8,6 +8,7 @@ Small tools from making 귤빛 songs and music videos.
 - [korean-law](https://github.com/gyulbit-tools/korean-law)
 - [lipsync-audio](https://github.com/gyulbit-tools/lipsync-audio)
 - [pending-answers-check](https://github.com/gyulbit-tools/pending-answers-check)
+- [pixel-contrast](https://github.com/gyulbit-tools/pixel-contrast)
 - [vault-semantic-search](https://github.com/gyulbit-tools/vault-semantic-search)
 - [video-breakdown-core](https://github.com/gyulbit-tools/video-breakdown-core)
 - [youtube-stats](https://github.com/gyulbit-tools/youtube-stats)
